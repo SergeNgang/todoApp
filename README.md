@@ -25,3 +25,7 @@ todoApp/
 ├── unchecked.png    # Icon for active tasks
 ├── list-icon.png    # Header logo icon
 └── README.md        # Project documentation
+
+ 
+## AI Declaration
+This project was rebuilt manually from scratch with incremental Git commits documenting each stage of development (initial layout, styling, core CRUD operations, due date support, and localStorage persistence). UI layout inspiration was drawn from standard web development tutorials on Youtube, while all HTML, CSS, and JavaScript files were written and structured by hand. An AI assistant (Google Gemini) was used strictly as a learning and debugging sounding board to troubleshoot CSS Flexbox alignment, verify localStorage persistence behavior, and review documentation clarity.
